@@ -1,0 +1,159 @@
+/* part 02: search, diet filters, dish cards, cart bar, receipt */
+    .search-section {
+      max-width: 900px;
+      margin: 14px auto 8px;
+      padding: 0 16px;
+      position: relative;
+    }
+
+    .search-box-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-pill);
+      padding: 4px 8px 4px 18px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+
+    .search-box-wrap svg { flex-shrink: 0; opacity: 0.5; }
+
+    #smart-search-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--text-main);
+      font-size: 15px;
+      font-family: inherit;
+      padding: 12px 10px;
+    }
+
+    #smart-search-input::placeholder { color: var(--text-dim); }
+
+    #clear-search-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: var(--text-muted);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+    }
+
+    #clear-search-btn.active { display: flex; }
+
+    .smart-chips-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 16px 4px;
+      scrollbar-width: none;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .smart-chips-bar::-webkit-scrollbar { display: none; }
+
+    .smart-chip {
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .smart-chip:active { background: rgba(212, 175, 55, 0.18); }
+
+    .diet-filter-row {
+      max-width: 900px;
+      margin: 6px auto 0;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .diet-btns { display: flex; gap: 6px; }
+
+    .diet-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .diet-btn.active {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .visible-count-text {
+      font-size: 11.5px;
+      color: var(--text-dim);
+      font-weight: 600;
+    }
+
+    .cat-nav-wrapper {
+      position: sticky;
+      top: 68px;
+      z-index: 90;
+      background: rgba(9, 13, 20, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      margin-top: 10px;
+    }
+
+    .cat-nav-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 16px;
+      max-width: 900px;
+      margin: 0 auto;
+      scrollbar-width: none;
+    }
+
+    .cat-nav-scroll::-webkit-scrollbar { display: none; }
+
+    .cat-nav-item {
+      flex-shrink: 0;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 15px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .cat-nav-item.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #10141c;
+      font-weight: 700;
+    }
